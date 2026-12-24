@@ -2,21 +2,15 @@
 
 RedStar Themes regroupe deux familles de themes pour Visual Studio Code :
 
-- **Red Star** : une palette rouge, noire et or, plus chaleureuse.
-- **Marx** : une interpretation plus radicale et editoriale, avec noir, blanc et rouge vif.
-
-## Identite
-
-- **Red Star** : nom officiel du theme et du package.
-- **Redstart** : identite visuelle, logo et direction graphique.
-- **Reddy** : mascotte, un rougequeue constructiviste.
+- **Red Star** : une palette rouge, noire et or.
+- **Marx** : une palette noir, blanc et rouge vif.
 
 ## Themes disponibles
 
 - **RedStar-Light** : interface claire, papier ivoire et accents rouges.
 - **RedStar-Dark** : interface sombre, noir charbon et rouges profonds.
-- **Marx-light** : interface claire, papier gris et rouge signaletique.
-- **Marx-dark** : interface sombre, noir editorial et rouge signaletique.
+- **Marx-light** : interface claire, papier gris et rouge vif.
+- **Marx-dark** : interface sombre, noir editorial et rouge vif.
 
 ## Installation locale
 
