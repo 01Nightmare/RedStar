@@ -9,7 +9,7 @@
 RedStar Themes regroupe deux familles de themes pour Visual Studio Code :
 
 - **Red Star** : une palette rouge, noire et or.
-- **Marx** : une palette noir, blanc et rouge vif.
+- **RedStar Forge** : une palette rouge, noire et or, plus chaleureuse et industrielle.
 
 ## Identite
 
@@ -25,14 +25,14 @@ RedStar Themes regroupe deux familles de themes pour Visual Studio Code :
 
 - **RedStar-Light** : interface claire, papier ivoire et accents rouges.
 - **RedStar-Dark** : interface sombre, noir charbon et rouges profonds.
-- **Marx-light** : interface claire, papier gris et rouge vif.
-- **Marx-dark** : interface sombre, noir editorial et rouge vif.
+- **RedStar-Forge-Light** : interface claire, papier ivoire et accents or.
+- **RedStar-Forge-Dark** : interface sombre, noir charbon et accents or.
 
 ## Apercus dans VS Code
 
-| RedStar Dark | RedStar Light |
+| RedStar Forge Dark | RedStar Forge Light |
 | --- | --- |
-| <img src="assets/redstar-dark-screenshot.png" alt="RedStar Dark dans Visual Studio Code" width="420"> | <img src="assets/redstar-light-screenshot.png" alt="RedStar Light dans Visual Studio Code" width="420"> |
+| <img src="assets/redstar-dark-screenshot.png" alt="RedStar Forge Dark dans Visual Studio Code" width="420"> | <img src="assets/redstar-light-screenshot.png" alt="RedStar Forge Light dans Visual Studio Code" width="420"> |
 
 ## Installation locale
 
@@ -41,7 +41,7 @@ RedStar Themes regroupe deux familles de themes pour Visual Studio Code :
 1. Ouvrir **le dossier `RedStar` lui-meme** dans Visual Studio Code.
 2. Appuyer sur `F5` et choisir **Run RedStar Theme** si VS Code le demande.
 3. Dans la fenetre **Extension Development Host**, ouvrir la palette de commandes.
-4. Executer **Preferences: Color Theme**, puis choisir un theme RedStar ou Marx.
+4. Executer **Preferences: Color Theme**, puis choisir un theme RedStar ou RedStar Forge.
 
 ### Installer dans VS Code
 
@@ -49,7 +49,7 @@ Depuis un terminal situe dans ce dossier :
 
 ```powershell
 npx @vscode/vsce package
-code --install-extension .\redstar-theme-1.0.4.vsix
+code --install-extension .\redstar-theme-1.0.6.vsix
 ```
 
 ## Licence

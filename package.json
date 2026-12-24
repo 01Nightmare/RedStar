@@ -1,8 +1,8 @@
 {
   "name": "redstar-theme",
   "displayName": "RedStar Themes",
-  "description": "Two constructivist-inspired Visual Studio Code theme families: Red Star and Marx.",
-  "version": "1.0.5",
+  "description": "Two constructivist-inspired Visual Studio Code theme families: Red Star and RedStar Forge.",
+  "version": "1.0.6",
   "publisher": "01Nightmare",
   "repository": "https://github.com/01Nightmare/RedStar",
   "license": "MIT",
@@ -43,14 +43,14 @@
         "path": "./themes/RedStar-Light-color-theme.json"
       },
       {
-        "label": "Marx-dark",
+        "label": "RedStar-Forge-Dark",
         "uiTheme": "vs-dark",
-        "path": "./themes/Marx-dark-color-theme.json"
+        "path": "./themes/RedStar-Forge-Dark-color-theme.json"
       },
       {
-        "label": "Marx-light",
+        "label": "RedStar-Forge-Light",
         "uiTheme": "vs",
-        "path": "./themes/Marx-light-color-theme.json"
+        "path": "./themes/RedStar-Forge-Light-color-theme.json"
       }
     ]
   }
