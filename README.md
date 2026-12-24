@@ -17,10 +17,6 @@ RedStar Themes regroupe deux familles de themes pour Visual Studio Code :
 - **Redstart** : identite visuelle, logo et direction graphique.
 - **Reddy** : mascotte, un rougequeue constructiviste.
 
-### Apercu pixel art
-
-<img src="assets/redstart-pixel-art.png" alt="Version pixel art de l'identite REDSTART" width="260">
-
 ## Themes disponibles
 
 - **RedStar-Light** : interface claire, papier ivoire et accents rouges.
