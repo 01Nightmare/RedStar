@@ -2,10 +2,11 @@
   "name": "redstar-theme",
   "displayName": "RedStar Themes",
   "description": "Two constructivist-inspired Visual Studio Code theme families: Red Star and Marx.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "01Nightmare",
   "repository": "https://github.com/01Nightmare/RedStar",
   "license": "MIT",
+  "icon": "assets/redstart-icon.png",
   "engines": {
     "vscode": "^1.80.0"
   },
