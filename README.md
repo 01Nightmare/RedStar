@@ -28,6 +28,12 @@ RedStar Themes regroupe deux familles de themes pour Visual Studio Code :
 - **Marx-light** : interface claire, papier gris et rouge vif.
 - **Marx-dark** : interface sombre, noir editorial et rouge vif.
 
+## Apercus dans VS Code
+
+| RedStar Dark | RedStar Light |
+| --- | --- |
+| <img src="assets/redstar-dark-screenshot.png" alt="RedStar Dark dans Visual Studio Code" width="420"> | <img src="assets/redstar-light-screenshot.png" alt="RedStar Light dans Visual Studio Code" width="420"> |
+
 ## Installation locale
 
 ### Tester avec F5
