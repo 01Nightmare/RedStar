@@ -2,13 +2,13 @@
   "name": "redstar-theme",
   "displayName": "RedStar Themes",
   "description": "Two constructivist-inspired Visual Studio Code theme families: Red Star and RedStar Forge.",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "publisher": "01Nightmare",
   "repository": "https://github.com/01Nightmare/RedStar",
   "license": "MIT",
   "icon": "assets/redstart-pixel-art.png",
   "galleryBanner": {
-    "color": "#161616",
+    "color": "#F1E9D2",
     "theme": "dark"
   },
   "engines": {
