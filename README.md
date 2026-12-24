@@ -1,9 +1,25 @@
 # RedStar Themes
 
+[![Marketplace](https://img.shields.io/visual-studio-marketplace/v/01Nightmare.redstar-theme?label=Marketplace)](https://marketplace.visualstudio.com/items?itemName=01Nightmare.redstar-theme)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/01Nightmare.redstar-theme)](https://marketplace.visualstudio.com/items?itemName=01Nightmare.redstar-theme)
+[![License](https://img.shields.io/github/license/01Nightmare/RedStar)](LICENSE)
+
+<img src="assets/redstart-marketplace-banner.png" alt="REDSTART Themes - constructivist color themes for VS Code" width="900">
+
 RedStar Themes regroupe deux familles de themes pour Visual Studio Code :
 
 - **Red Star** : une palette rouge, noire et or.
 - **Marx** : une palette noir, blanc et rouge vif.
+
+## Identite
+
+- **Red Star** : nom officiel du theme et du package.
+- **Redstart** : identite visuelle, logo et direction graphique.
+- **Reddy** : mascotte, un rougequeue constructiviste.
+
+### Apercu pixel art
+
+<img src="assets/redstart-pixel-art.png" alt="Version pixel art de l'identite REDSTART" width="260">
 
 ## Themes disponibles
 
@@ -27,7 +43,7 @@ Depuis un terminal situe dans ce dossier :
 
 ```powershell
 npx @vscode/vsce package
-code --install-extension .\redstar-theme-1.0.0.vsix
+code --install-extension .\redstar-theme-1.0.4.vsix
 ```
 
 ## Licence
