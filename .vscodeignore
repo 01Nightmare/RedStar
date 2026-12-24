@@ -3,3 +3,5 @@
 .vscode/**
 *.vsix
 node_modules/**
+private/**
+.gitignore
